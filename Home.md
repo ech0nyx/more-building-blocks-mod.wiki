@@ -1,0 +1,13 @@
+# Welcome to the More Building Blocks wiki!
+
+### [Crafting Guide](https://github.com/ech0nyx/more-building-blocks/wiki/Crafting-Guide)
+Have questions as to how our blocks are crafted? Check out this handy guide for images and explanations of all the major recipes.
+
+### [Material and Block Types](https://github.com/ech0nyx/more-building-blocks/wiki/Material-and-Block-Types)
+Want to see a list of what block types and materials we support? This list shows the current and upcoming plans for the block sets that are or will be part of More Building Blocks
+
+### [Material Set Lists](https://github.com/ech0nyx/more-building-blocks/wiki/Material-Set-Lists)
+This page has a more in depth look into which blocks we add to each set, including the vanilla blocks that already exist for that set.  Also contains set lists for upcoming additions.
+
+### [Version History and Changelogs](https://github.com/ech0nyx/more-building-blocks/wiki/Version-History)
+Want to know more about what different updates we've had, and our plans going forward? This list shows all major and minor updates, when they released, and what was added.
