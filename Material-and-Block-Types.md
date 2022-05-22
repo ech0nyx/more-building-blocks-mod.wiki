@@ -1,16 +1,16 @@
 ## More Building Blocks supports a large number of material types and block types.  
 ### **The following Material types are supported:**
-* [Stone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#stone)
-* [Granite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#granite)
-* [Diorite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#diorite)
-* [Andesite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#andesite)
-* [Deepslate](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#deepslate)
 * [Tuff](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#tuff)
 * [Calcite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#calcite)
 * [Dripstone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#dripstone)
 * [Basalt](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#basalt)
 
 ### **The following material types will be supported in future updates:**
+* [Stone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#stone)
+* [Granite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#granite)
+* [Diorite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#diorite)
+* [Andesite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#andesite)
+* [Deepslate](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#deepslate)
 * Mud
 
 ### **The following block types are supported:**
