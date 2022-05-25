@@ -24,7 +24,7 @@
  
 : Will have Walls, Stairs and Slabs)
 
-: Will have [Mossy/Cracked](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Crafting-Guide#crackedmossy) Variants
+: Will have [Mossy/Cracked](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Crafting-Guide#crackedmossy) ([Cobbled](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Crafting-Guide#cobbled) = Cracked base form of stone-like materials) Variants
 
 
 ### **The following block types will be supported in future updates:**
