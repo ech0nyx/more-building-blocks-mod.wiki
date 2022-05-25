@@ -28,6 +28,7 @@
 * [Copper](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#copper)
 * [Amethyst](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#amethyst)
 * [Prismarine](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#prismarine)
+* [Dark Prismarine](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#darkprismarine)
 * [Purpur](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#purpur)
 * [Sandstone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#sandstone)
 * [Red Sandstone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#redsandstone)
