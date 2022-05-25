@@ -24,7 +24,7 @@
 * [End Stone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#endstone)
 * [Netherrack](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#netherrack)
 * [Crimsonite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#crimsonite)
-* [Warpedite Netherrack](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#warpedite)
+* [Warpedite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#warpedite)
 * [Copper](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#copper)
 * [Amethyst](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#amethyst)
 * [Prismarine](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#prismarine)
