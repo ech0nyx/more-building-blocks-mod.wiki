@@ -11,7 +11,21 @@
 * [Diorite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#diorite)
 * [Andesite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#andesite)
 * [Deepslate](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#deepslate)
+* [Kyanite](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#kyanite)
+* [Blackstone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#blackstone)
 * Mud
+* [Quartz](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#quartz)
+* [End Stone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#endstone)
+* [Netherrack](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#netherrack)
+* [Crimson Netherrack](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#crimsonnetherrack)
+* [Warped Netherrack](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#warpednetherrack)
+* [Copper](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#copper)
+* [Amethyst](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#amethyst)
+* [Prismarine](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#prismarine)
+* [Purpur](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#purpur)
+* [Sandstone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#sandstone)
+* [Red Sandstone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#redsandstone)
+* [Soul Sandstone](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Material-Set-Lists#soulsandstone)
 
 ### **The following block types are supported:**
 * [Polished](https://github.com/ech0nyx/more-building-blocks-mod/wiki/Crafting-Guide#polished)
