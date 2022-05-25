@@ -19,7 +19,7 @@ Vanilla Stone Blocks:
 * Stone Bricks
 * Chiseled Stone ("Chiseled Stone Bricks" in Vanilla)
 
-New Stone Blocks:
+MBB Stone Blocks:
 * Polished Stone
 * Stone Tiles
 * Stone Pillar
@@ -35,7 +35,7 @@ Vanilla Deepslate Blocks:
 * Deepslate Tiles
 * Chiseled Deepslate
 
-New Deepslate Blocks:
+MBB Deepslate Blocks:
 * Smooth Deepslate
 * Deepslate Pillar
 * Cut Deepslate
@@ -48,7 +48,7 @@ Vanilla Blackstone Blocks:
 * Blackstone Bricks ("Polished Blackstone Bricks" in Vanilla)
 * Chiseled Blackstone ("Chiseled Polished Blackstone" in Vanilla)
 
-New Blackstone Blocks:
+MBB Blackstone Blocks:
 * Cobbled Blackstone
 * Blackstone Tiles
 * Smooth Blackstone
@@ -61,7 +61,7 @@ Vanilla Granite Blocks:
 * Granite
 * Polished Granite
 
-New Granite Blocks:
+MBB Granite Blocks:
 * Cobbled Granite
 * Granite Bricks
 * Granite Tiles
@@ -76,7 +76,7 @@ Vanilla Diorite Blocks:
 * Diorite
 * Polished Diorite
 
-New Diorite Blocks:
+MBB Diorite Blocks:
 * Cobbled Diorite
 * Diorite Bricks
 * Diorite Tiles
@@ -91,7 +91,7 @@ Vanilla Andesite Blocks:
 * Andesite
 * Polished Andesite
 
-New Andesite Blocks:
+MBB Andesite Blocks:
 * Cobbled Andesite
 * Andesite Bricks
 * Andesite Tiles
@@ -105,7 +105,7 @@ New Andesite Blocks:
 Vanilla Tuff Blocks:
 * Tuff
 
-Consistency+ Tuff Blocks:
+MBB Tuff Blocks:
 * Cobbled Tuff
 * Polished Tuff
 * Tuff Bricks
@@ -120,7 +120,7 @@ Consistency+ Tuff Blocks:
 Vanilla Calcite Blocks:
 * Calcite
 
-Consistency+ Calcite Blocks:
+MBB Calcite Blocks:
 * Cobbled Calcite
 * Polished Calcite
 * Calcite Bricks
@@ -135,7 +135,7 @@ Consistency+ Calcite Blocks:
 Vanilla Dripstone Blocks:
 * Dripstone
 
-Consistency+ Dripstone Blocks:
+MBB Dripstone Blocks:
 * Cobbled Dripstone
 * Polished Dripstone
 * Dripstone Bricks
@@ -151,7 +151,7 @@ Vanilla End Stone Blocks:
 * End Stone
 * End Stone Bricks
 
-Consistency+ End Stone Blocks:
+MBB End Stone Blocks:
 * Cobbled End Stone
 * Polished End Stone
 * End Stone Tiles
@@ -170,7 +170,7 @@ Vanilla Sandstone Blocks:
 * Smooth Sandstone
 * Cut Sandstone
 
-Consistency+ Sandstone Blocks:
+MBB Sandstone Blocks:
 * Cobbled Sandstone
 * Polished Sandstone
 * Sandstone Bricks
@@ -185,7 +185,7 @@ Vanilla Red Sandstone Blocks:
 * Smooth Red Sandstone
 * Cut Red Sandstone
 
-New Red Sandstone Blocks:
+MBB Red Sandstone Blocks:
 * Cobbled Red Sandstone
 * Polished Red Sandstone
 * Red Sandstone Bricks
@@ -195,7 +195,7 @@ New Red Sandstone Blocks:
 ### Soul Sandstone
 Vanilla Soul Sandstone Blocks:
 
-Consistency+ Soul Sandstone Blocks:
+MBB Soul Sandstone Blocks:
 * Soul Sandstone
 * Cobbled Soul Sandstone
 * Polished Soul Sandstone
@@ -278,7 +278,7 @@ Vanilla Basalt Blocks:
 * Smooth Basalt
 * Basalt Pillar ("Polished Basalt" in Vanilla)
 
-Consistency+ Basalt Blocks:
+MBB Basalt Blocks:
 * Cobbled Basalt
 * Polished Basalt
 * Basalt Bricks
@@ -294,7 +294,7 @@ Vanilla Prismarine Blocks:
 * Prismarine
 * Prismarine Bricks
 
-Consistency+ Prismarine Blocks
+MBB Prismarine Blocks
 * Polished Prismarine
 * Prismarine Tiles
 * Chiseled Prismarine
@@ -307,7 +307,7 @@ Consistency+ Prismarine Blocks
 Vanilla Dark Prismarine Blocks:
 * Dark Prismarine
 
-Consistency+ Dark Prismarine Blocks:
+MBB Dark Prismarine Blocks:
 * Polished Dark Prismarine
 * Dark Prismarine Bricks
 * Dark Prismarine Tiles
@@ -325,7 +325,7 @@ Vanilla Quartz Blocks:
 * Quartz Pillar
 * Chiseled Quartz
 
-Consistency+ Quartz Blocks:
+MBB Quartz Blocks:
 * Polished Quartz
 * Quartz Tiles
 * Cut Quartz
@@ -350,7 +350,7 @@ Vanilla Snow Blocks:
 * Snow
 
 MBB Snow Blocks:
-* Polished Snow
+* Packed Snow ("Polished" version of snow)
 * Snow Bricks
 * Snow Tiles
 * Chiseled Snow
@@ -377,7 +377,7 @@ MBB Packed Ice Blocks:
 Vanilla Blue Ice Blocks:
 * Blue Ice
 
-Consistency+ Ice Blocks:
+MBB Ice Blocks:
 * Blue Polished Ice
 * Blue Ice Bricks
 * Blue Ice Tiles
