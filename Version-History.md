@@ -9,7 +9,7 @@
 
 ### 1.1.0
 - 3 blocks were added: stone wall, smooth stone wall and smooth stone stairs
-- 1.1.0 was released on Mar 9th 2022
+- 1.1.0 was released on Mar 8th 2022
 
 ### 1.1.1
 - Updated textures for tuff and calcite bricks
