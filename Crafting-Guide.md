@@ -3,22 +3,22 @@
 ### Polished
 Polished is crafted the same way as vanilla, using 4 of the base material block to get 4 polished in return.
 
-![Polished Recipe](https://i.imgur.com/1Ia9V1s.png)
+![Polished Recipe](https://imagizer.imageshack.com/v2/240x127q90/c/r/923/XFIH2O.png)
 
 ### Bricks
 Bricks are crafted using 4 polished blocks, granting 4 brick blocks in return.  This is how some vanilla brick blocks worked, although some used the base material.
 
-![Bricks Recipe](https://i.imgur.com/pOsO25l.png)
+![Bricks Recipe](https://imagizer.imageshack.com/v2/240x130q90/c/r/923/nDtqdU.png)
 
 ### Tiles
 Tiles are created using a 2x2 arrangement of cut, similar to how cut was made out of bricks.  This is slightly different than the vanilla recipe, which used bricks rather than cut.
 
-![Tiles Recipe](https://i.imgur.com/OSV7lJg.png)
+![Tiles Recipe](https://imagizer.imageshack.com/v2/240x133q90/c/r/924/eaR1Pt.png)
 
 ### Chiseled
 The chiseled recipe does not differ a lot from the vanilla one, using 2 base block slabs in a vertical line to create 1 chiseled block.
 
-![Chiseled Recipe](https://i.imgur.com/Ny9UtFv.png)
+![Chiseled Recipe](https://imagizer.imageshack.com/v2/240x131q90/c/r/924/0gJST7.png)
 
 ### Smooth
 Smooth blocks are created the same way as vanilla, by smelting them in a furnace.  This creates a 1:1 ratio for input to output, and also works on slabs, stairs, walls, and gates.  Smooth are one of the only variants *not* able to be created in a stonecutter, although they can be cut into their other forms - slabs, stairs, walls, and gates - through the stonecutter.
