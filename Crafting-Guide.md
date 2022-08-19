@@ -31,7 +31,7 @@ Pillars are crafted using 2 polished blocks in a vertical line, giving back 2 pi
 ![Pillar Recipe](https://i.imgur.com/GAY1rsu.png)
 
 ### Cut
-Cut blocks are crafted using a 2x2 arrangement of bricks, with an output of 4.  This is different than the few vanilla blocks that have cut variants.
+Cut blocks are crafted using 2 brick slabs in a vertical line, giving back 1 cut block.
 
 ![Cut Recipe](https://i.imgur.com/3FUE1PR.png)
 
